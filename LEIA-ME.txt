@@ -1,0 +1,3 @@
+ONLINE: publicar todo o conteudo desta pasta no GitHub Pages (branch main, pasta raiz).
+OFFLINE no celular: abrir o link publicado uma vez com internet e usar "Adicionar a tela inicial".
+OFFLINE no computador: extrair o ZIP e abrir index.html.
